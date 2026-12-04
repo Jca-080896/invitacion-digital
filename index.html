@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a83f70">
+  <meta name="description" content="Una invitación especial para celebrar juntos.">
+  <title>Mis XV Años - Estrella Monserrat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <audio id="backgroundMusic" autoplay muted loop preload="auto" playsinline>
+    <source src="Luna_-_Zo%C3%A9_%28LetraLyrics%29_%28Unplugged%29.mp3" type="audio/mpeg">
+  </audio>
+  <div class="music-player">
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Activar música" aria-pressed="false">
+      <svg class="music-note-icon" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M9 18V5l12-2v13M9 10l12-2" fill="none" stroke="#3d0d20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <ellipse cx="6" cy="18" rx="3" ry="2.2" fill="none" stroke="#3d0d20" stroke-width="1.8" />
+        <ellipse cx="18" cy="16" rx="3" ry="2.2" fill="none" stroke="#3d0d20" stroke-width="1.8" />
+        <path class="music-note-slash" d="M4 4l16 16" fill="none" stroke="#3d0d20" stroke-width="1.8" stroke-linecap="round" />
+      </svg>
+    </button>
+  </div>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-bloom hero-bloom-left" aria-hidden="true"></div>
+      <div class="hero-bloom hero-bloom-right" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Mis XV años</p>
+        <h1><span data-config="personFirst">Estrella Monserrat</span><strong data-config="personLast">Contreras Barrios</strong></h1>
+        <div class="ornament"><span></span><b>✦</b><span></span></div>
+        <p class="hero-date" data-config="dateText">Sábado · 26 de Diciembre · 2026</p>
+        <button class="primary-button" id="openInvitation" type="button">Descubrir invitación</button>
+      </div>
+      <a class="scroll-cue" href="#mensaje" aria-label="Desplazarse hacia abajo">↓</a>
+    </section>
+
+    <section class="intro section-pad" id="mensaje">
+      <div class="floral-mark" aria-hidden="true">✿</div>
+      <p class="eyebrow">UN DÍA PARA RECORDAR</p>
+      <h2><span data-config="invitationMessage">Con la bendición de dios y de mis padres</span></h2>
+      <p class="body-copy" data-config="welcomeMessage">Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que queremos. Será un honor celebrar contigo este día tan especial.</p>
+      <div class="divider"><span></span><b>✦</b><span></span></div>
+    </section>
+
+    <section class="family-section section-pad">
+      <p class="eyebrow">CON AMOR Y GRATITUD</p>
+      <h2>Mis XV años</h2>
+      <div class="family-grid">
+        <article>
+          <span class="family-label">Mis padres</span>
+          <p data-config="fatherName">Ricardo contreras águilar</p>
+          <div class="ampersand">&</div>
+          <p data-config="motherName">Olga lidia barrios lopez</p>
+        </article>
+        <article>
+          <span class="family-label">Mis padrinos</span>
+          <p data-config="godfatherOne">Ana Laura perez Peralta</p>
+          <div class="ampersand">&</div>
+          <p data-config="godfatherTwo">Rutilio Garcia de la cruz</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <p class="eyebrow">CUENTA REGRESIVA</p>
+      <h2>Falta muy poco</h2>
+      <div class="countdown" id="countdown" data-date="2026-12-26T12:00:00">
+        <div><strong id="days">00</strong><span>DÍAS</span></div>
+        <div><strong id="hours">00</strong><span>HORAS</span></div>
+        <div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+    </section>
+
+    <section class="details section-pad">
+      <div class="section-heading">
+        <p class="eyebrow">ACOMPAÑAME</p>
+        <h2>a la ceremonia</h2>
+      </div>
+      <div class="church-card">
+        <div class="card-ornament" aria-hidden="true"><span></span><b>✦</b><span></span></div>
+        <p class="church-time" data-config="eventTime">12:00 pm</p>
+        <h3 data-config="venueName">Nuestra señora del Carmen pabanco Papantla</h3>
+      </div>
+    </section>
+
+    <section class="venue-section section-pad">
+      <div class="venue-shell">
+        <div class="venue-copy">
+          <p class="eyebrow">CELEBRACIÓN</p>
+          <p class="venue-name">Domo de Pabanco</p>
+          <p class="venue-after">Después de la misa</p>
+          <a class="venue-button" data-reception-map-link href="#" target="_blank" rel="noopener">Abrir ubicación <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-pad">
+      <div class="closing-frame">
+        <p class="eyebrow">CON CARIÑO</p>
+        <h2>¡Te esperamos!</h2>
+        <p>Será aún más especial si estás ahí.</p>
+        <div class="ornament">✦</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Realizado por <span>Aldo Escobedo</span></footer>
+  <script src="js/config.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

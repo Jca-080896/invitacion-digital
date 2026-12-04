@@ -1,0 +1,47 @@
+@media (max-width: 650px) {
+  .section-pad { padding: 4.8rem 1.2rem; }
+  .hero { min-height: 100svh; padding: 2.2rem 1rem; }
+  .hero-frame { inset: 9px; }
+  .hero h1 { font-size: clamp(2.8rem, 13vw, 4.2rem); }
+  .hero-content {
+    min-height: min(620px, calc(100svh - 44px));
+    width: min(410px, calc(100vw - 32px));
+    padding: 3.2rem 1.1rem 2.4rem;
+  }
+  .monogram { width: 64px; height: 64px; font-size: 2.8rem; }
+  .card-flower { font-size: 3.4rem; }
+  .hero-date { margin: 1.2rem 0 1.6rem; }
+  .scroll-cue { bottom: .8rem; }
+  .hero-bloom { width: 150px; height: 150px; }
+  .family-grid { grid-template-columns: 1fr; }
+  .family-grid { border-radius: 100px 100px 12px 12px; }
+  .family-grid article { padding: 2.5rem 1.2rem; }
+  .family-grid article + article { border-left: 0; border-top: 1px solid rgba(173,46,104,.15); }
+  .church-card { padding: 3rem 1.2rem; }
+  .church-card { border-radius: 140px 140px 12px 12px; }
+  .venue-section { padding-inline: .8rem; }
+  .venue-shell {
+    width: 100%;
+    min-height: 0;
+    grid-template-columns: 1fr;
+  }
+  .venue-copy {
+    min-height: 310px;
+    padding: 3rem 1.2rem 2.5rem;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255,255,255,.18);
+  }
+  .venue-copy h2 { font-size: 2.6rem; }
+  .venue-button { width: min(260px, 100%); justify-content: center; }
+  .venue-art { min-height: 280px; }
+  .venue-arch { width: 170px; height: 220px; }
+  .countdown { gap: 1rem; }
+  .countdown div { min-width: 62px; }
+  .closing-frame { padding: 3.2rem 1.2rem; }
+  .music-player { right: max(14px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); }
+  .music-toggle { width: 58px; height: 58px; }
+  .ornament span, .divider span { width: 45px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
